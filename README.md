@@ -1,12 +1,11 @@
-# 챌린저스 핀볼 다운로드
+# 챌린저스 월드 직업 투표 및 핀볼
 
-[Windows 배포판과 사용 안내](../../releases)
+**[후원판 Windows x64 ZIP 다운로드](https://raw.githubusercontent.com/lazybear819/challengers-pinball-downloads/35d24848f13aea05957c997df244a1238a5550b0/ChallengersPinball-Windows-x64.zip)**
 
-## 오버레이 직업군 마크 업데이트
+1. ZIP 파일을 다운로드하고 **모두 압축 풀기**를 선택합니다.
+2. 압축을 푼 폴더에서 **Start.exe**를 실행합니다.
+3. 관리자 화면이 자동으로 열립니다. 열리지 않으면 브라우저에 `http://127.0.0.1:3000/admin`을 입력합니다.
 
-도적은 보라색 표창, 해적은 회색 닻으로 표시됩니다. 해당 직업군의 득표 막대에도 같은 색을 사용합니다.
+치지직 후원 연동, 가상 후원 테스트, OBS·프리즘 브라우저 소스 등록은 동봉된 **START-HERE.txt**를 참고하세요.
 
-1. 프로그램을 종료합니다.
-2. [후원판 업데이트 파일](overlay-update/donation/app/public)을 엽니다.
-3. `overlay.html`, `assets/overlay.css`, `assets/overlay.js`를 내려받아 설치 폴더의 `app/public` 아래 같은 위치에 덮어씁니다.
-4. 프로그램을 다시 실행하고 OBS 또는 프리즘의 브라우저 소스를 새로고침합니다.
+[사용 설명서](https://raw.githubusercontent.com/lazybear819/challengers-pinball-downloads/35d24848f13aea05957c997df244a1238a5550b0/START-HERE.txt) · [릴리스 안내](../../releases/latest)
