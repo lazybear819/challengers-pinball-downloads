@@ -1,1 +1,1 @@
-5bcbd64874571ed61802a4bd60807ecdfd053b6bb136288122aacce2e5fc7ffc  ChallengersPinball-Windows-x64.zip
+ab50c8acae4c44e82ab460a30fda046fcaef8be4409024a2a7d51c542b97adb6  ChallengersPinball-Windows-x64.zip
